@@ -3,7 +3,7 @@
 
 package:
   name: r-leaflet.minicharts
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 563630f77c077b8119271ad156f28ed3b203362f98bc426552cd0860fb2d3f35
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
